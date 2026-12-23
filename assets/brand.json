@@ -1,0 +1,35 @@
+{
+  "name": "Kaan",
+  "subtitle": "Rust, compilers and small tools",
+  "ink": "#231b47",
+  "primary": "#6948ca",
+  "bright": "#c4adff",
+  "badges": [
+    "Rust",
+    "Compilers",
+    "Hobbyist"
+  ],
+  "signal": [
+    4,
+    8,
+    15,
+    24,
+    36,
+    47,
+    28,
+    14,
+    8,
+    5,
+    16,
+    28,
+    41,
+    28,
+    16,
+    6,
+    14,
+    21,
+    11,
+    4
+  ],
+  "profile": true
+}
