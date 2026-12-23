@@ -20,10 +20,6 @@ I'm a hobbyist developer in Istanbul. I'm learning Rust and English, and I'm cur
 | [Study Period](https://github.com/kaan-rs/study-period) | My Rust notebook, from ownership exercises to a Lox interpreter. |
 | [Driftmark](https://github.com/kaan-rs/driftmark) | An early Rust workspace for comparing pages during site migrations. |
 
-## Repository design
-
-I keep the [design and documentation standard](docs/repository-standard.md), [README template](templates/README.md.template) and [asset generator](tools/brand.py) here.
-
 ## Contact
 
 Learning Rust too? [Send me a note](mailto:kaan@temrenlab.com).
