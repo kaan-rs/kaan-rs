@@ -1,0 +1,32 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Project name · Short purpose" width="100%">
+</picture>
+
+<p>
+  <img src="assets/badge-1.svg" alt="Technology" height="30">
+  <img src="assets/badge-2.svg" alt="Domain" height="30">
+  <img src="assets/badge-3.svg" alt="Status" height="30">
+</p>
+
+Project name helps a specific reader accomplish a specific task. Describe its current scope in one or two sentences.
+
+## Features
+
+- Describe an action the reader can perform.
+- Explain a second useful capability.
+- Mention a relevant constraint or supported environment.
+
+## Installation
+
+List prerequisites and side effects. Replace this paragraph with the tested setup commands.
+
+## Usage
+
+Show one runnable example and its expected result.
+
+## Documentation
+
+Link to the guide and relevant policies in this repository.
+
+[Repository standard](https://github.com/kaan-rs/kaan-rs/blob/main/docs/repository-standard.md)

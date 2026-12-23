@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="268" viewBox="0 0 1200 268" role="img" aria-label="Kaan · Rust, compilers and small tools">
+<title>Kaan · Rust, compilers and small tools</title>
+
+<defs><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#c4adff" opacity=".18"/></pattern></defs>
+<rect width="1200" height="268" fill="#231b47" rx="24"/>
+<rect width="1200" height="268" fill="url(#dots)" rx="24"/>
+<rect x="70" y="50" width="168" height="168" rx="39" fill="#c4adff" opacity=".42"/>
+<g transform="translate(74 54) scale(5)">
+<rect width="32" height="32" rx="7" fill="#231b47"/>
+<g shape-rendering="crispEdges">
+<path fill="#c4adff" d="M14 3h4v4h-4zM15 7h2v3h-2zM7 9h18v2h2v13h-2v2H7v-2H5V11h2zM2 14h2v7H2zm26 0h2v7h-2z"/>
+<path fill="#231b47" d="M9 12h14v2h1v7H8v-7h1zM13 23h6v1h-6z"/>
+<path fill="#fffbe8" d="M11 15h3v4h-3zm7 0h3v4h-3zM14 3h4v3h-4z"/>
+<path fill="#6948ca" d="M8 9h8v1H8zM7 24h4v2H7zm14 0h4v2h-4z"/>
+</g></g>
+<g font-family="Inter,DejaVu Sans,sans-serif" fill="#ffffff">
+<text x="278" y="141" font-size="86" font-weight="700" letter-spacing="-3">Kaan</text>
+<text x="282" y="192" font-size="25" opacity=".83">Rust, compilers and small tools</text>
+</g>
+<g fill="#c4adff"><rect x="846" y="130" width="7" height="8" rx="3.5"/><rect x="860" y="126" width="7" height="16" rx="3.5"/><rect x="874" y="119" width="7" height="30" rx="3.5"/><rect x="888" y="110" width="7" height="48" rx="3.5"/><rect x="902" y="98" width="7" height="72" rx="3.5"/><rect x="916" y="87" width="7" height="94" rx="3.5"/><rect x="930" y="106" width="7" height="56" rx="3.5"/><rect x="944" y="120" width="7" height="28" rx="3.5"/><rect x="958" y="126" width="7" height="16" rx="3.5"/><rect x="972" y="129" width="7" height="10" rx="3.5"/><rect x="986" y="118" width="7" height="32" rx="3.5"/><rect x="1000" y="106" width="7" height="56" rx="3.5"/><rect x="1014" y="93" width="7" height="82" rx="3.5"/><rect x="1028" y="106" width="7" height="56" rx="3.5"/><rect x="1042" y="118" width="7" height="32" rx="3.5"/><rect x="1056" y="128" width="7" height="12" rx="3.5"/><rect x="1070" y="120" width="7" height="28" rx="3.5"/><rect x="1084" y="113" width="7" height="42" rx="3.5"/><rect x="1098" y="123" width="7" height="22" rx="3.5"/><rect x="1112" y="130" width="7" height="8" rx="3.5"/></g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="30" viewBox="0 0 104 30" role="img" aria-label="Hobbyist">
+<title>Hobbyist</title>
+<rect x="2" y="2" width="102" height="28" rx="8" fill="#c4adff"/>
+<rect width="102" height="28" rx="8" fill="#231b47"/>
+<path transform="translate(4 -1)" fill="#c4adff" d="M10 7h6v2h3v3h2v6h-2v3h-3v2h-6v-2H7v-3H5v-6h2V9h3z"/>
+<text x="31" y="19" font-family="DejaVu Sans Mono,monospace" font-size="13" fill="white">Hobbyist</text>
+</svg>
